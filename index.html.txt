@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #eaf2ff;
+            text-align: center;
+        }
+        header {
+            background: #123c69;
+            color: white;
+            padding: 30px;
+        }
+        nav {
+            background: #222;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+        main {
+            padding: 60px 20px;
+        }
+        button {
+            background: #123c69;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Digital World</h1>
+    <p>Welcome to My Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+    <h2>Welcome to Digital World!</h2>
+    <p>This is my first website.</p>
+    <button>Explore Now</button>
+</main>
+
+</body>
+</html>
